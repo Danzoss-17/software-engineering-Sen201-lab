@@ -1,0 +1,9 @@
+Software engineering is defined as a branch associated with the development of software products using well-defined scientific principles, methods and procedures.
+The outcome of software engineering is an efficient and reliable software product. OR
+
+Software engineering is the process of designing developing, testing and maintening software. OR
+
+Software engineering is a systematic way of designing and structuring software products, by applying basic engineering principles before developing the software. OR
+
+Software engineering is the application of engineering principles to the design, development, testing, and maintenance of software. It is a systematic approach to building high-quality, 
+reliable software that meets user needs while considering factors like time and budget. Key activities include requirements gathering, coding, testing, and ongoing maintenance.  
